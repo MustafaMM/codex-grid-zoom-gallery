@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Codex Grid Zoom Gallery for Elementor
  * Description: A reusable 3x3 image grid that expands around its center image into a full-screen, scroll-scrubbed story panel.
- * Version: 1.0.4
+ * Version: 1.0.5
  * Author: Codex
  * Text Domain: codex-grid-zoom-gallery
  * Requires at least: 6.4
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CGZG_VERSION', '1.0.4' );
+define( 'CGZG_VERSION', '1.0.5' );
 define( 'CGZG_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CGZG_URL', plugin_dir_url( __FILE__ ) );
 
